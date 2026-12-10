@@ -84,7 +84,7 @@ Models were evaluated using **Recall (Sensitivity)**, **PR-AUC**, and **F2-Score
 | **Logistic Regression** (Balanced) | 0.50 | 63.6% | 25.2% | 0.487 | 0.321 | 0.710 |
 | **Random Forest** (Balanced) | 0.50 | 43.8% | 27.4% | 0.391 | 0.304 | 0.698 |
 | **HistGradientBoosting** (Default) | 0.50 | 61.1% | 24.6% | 0.471 | 0.309 | 0.698 |
-| **HistGradientBoosting (Tuned Triage)** | **0.27** | **91.3%** | **21.7%** | **0.552** | **0.309** | **0.698** |
+| **HistGradientBoosting (Tuned Triage)** | **0.27** | **91.3%** | **18.2%** | **0.506** | **0.309** | **0.698** |
 
 ### Clinical Impact of Threshold Tuning
 In public health screening, a **False Negative** (leaving a high-risk diabetic patient undiagnosed) is clinically dangerous, whereas a **False Positive** (administering a routine blood test) carries negligible medical risk.
